@@ -1,0 +1,5 @@
+phonenumbers
+requests
+colorama
+rich0
+
